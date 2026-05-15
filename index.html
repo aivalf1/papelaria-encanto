@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papelaria Encanto</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f8f4ff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7b2cbf, #ff8fab);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 110px;
+      height: 110px;
+      margin: 0 auto 15px;
+      background-color: white;
+      color: #7b2cbf;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background-color: #5a189a;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 45px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #7b2cbf;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .produto-linha h3 {
+      color: #c9184a;
+      margin-bottom: 10px;
+    }
+
+    .produto-linha ul {
+      list-style: none;
+    }
+
+    .produto-linha li {
+      background-color: #fce7f3;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .contato p, .faq p {
+      margin-bottom: 10px;
+    }
+
+    .botao-whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #25d366;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #5a189a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <div class="logo">PE</div>
+    <h1>Papelaria Encanto</h1>
+    <p>Materiais escolares, escritório e presentes criativos em um só lugar.</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre a Empresa</h2>
+    <div class="card">
+      <p>A Papelaria Encanto é uma empresa fictícia do ramo de comércio, criada para atender estudantes, profissionais e clientes que procuram produtos úteis, bonitos e acessíveis. Nosso objetivo é oferecer materiais escolares, itens de escritório e presentes personalizados com qualidade, organização e bom atendimento.</p>
+      <p>A loja busca facilitar o dia a dia dos clientes, reunindo em um único lugar produtos para estudos, trabalho e ocasiões especiais.</p>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="produtos">
+      <div class="card produto-linha">
+        <h3>Materiais Escolares</h3>
+        <ul>
+          <li>Caderno universitário</li>
+          <li>Lápis de cor</li>
+          <li>Estojo escolar</li>
+          <li>Mochila escolar</li>
+        </ul>
+      </div>
+
+      <div class="card produto-linha">
+        <h3>Materiais de Escritório</h3>
+        <ul>
+          <li>Caneta esferográfica</li>
+          <li>Bloco de anotações</li>
+          <li>Pasta organizadora</li>
+          <li>Grampeador</li>
+        </ul>
+      </div>
+
+      <div class="card produto-linha">
+        <h3>Presentes e Personalizados</h3>
+        <ul>
+          <li>Caneca personalizada</li>
+          <li>Agenda decorada</li>
+          <li>Kit presente</li>
+          <li>Chaveiro personalizado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Linha de Comunicação</h2>
+    <div class="card contato">
+      <p><strong>WhatsApp:</strong> (66) 99999-9999</p>
+      <p><strong>E-mail:</strong> contato@papelariaencanto.com</p>
+      <p><strong>Endereço:</strong> Avenida Central, nº 100, Centro</p>
+      <p><strong>Horário de atendimento:</strong> Segunda a sexta, das 8h às 18h</p>
+      <a class="botao-whatsapp" href="#">Fale conosco pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Perguntas Frequentes - FAQ</h2>
+    <div class="card faq">
+      <p><strong>1. A loja faz entrega?</strong><br>Sim. A Papelaria Encanto realiza entregas na cidade e também permite retirada na loja.</p>
+      <p><strong>2. A loja aceita encomendas personalizadas?</strong><br>Sim. Trabalhamos com canecas, agendas e kits personalizados mediante encomenda.</p>
+      <p><strong>3. Quais são as formas de pagamento?</strong><br>Aceitamos dinheiro, cartão de débito, cartão de crédito e Pix.</p>
+      <p><strong>4. Posso fazer pedido pelo WhatsApp?</strong><br>Sim. O cliente pode entrar em contato pelo WhatsApp para consultar produtos e fazer pedidos.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Papelaria Encanto - Site desenvolvido para atividade acadêmica.</p>
+  </footer>
+</body>
+</html>
